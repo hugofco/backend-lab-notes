@@ -1,6 +1,6 @@
 # Toolkit: Containers, Web Servers, Observability, Data Formats & APIs
 
-*A friendly, textbook-ish (maybe) guide. Seven tools, one coherent...*
+*A friendly, textbook-ish (maybe) guide. Seven tools, one coherent... thing*
 
 ## Table of Contents
 
@@ -12,7 +12,7 @@
 5. [Nginx](#5-nginx)
 6. [Prometheus](#6-prometheus)
 7. [Grafana](#7-grafana)
-8. [The Capstone Project: Tying It All Together](#8-the-capstone-project-tying-it-all-together)
+8. [The Project: Tying It All Together](#8-the-capstone-project-tying-it-all-together)
 9. [Suggested Learning Roadmap](#9-suggested-learning-roadmap)
 10. [Cheat Sheets](#10-cheat-sheets)
 
