@@ -1,6 +1,6 @@
 # Toolkit: Containers, Web Servers, Observability, Data Formats & APIs
 
-*A friendly, textbook-ish (maybe) guide. Seven tools, one coherent... thing.*
+*A friendly, textbook-ish (maybe) guide. Seven tools, one coherent... readme.*
 
 ## Table of Contents
 
