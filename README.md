@@ -1506,7 +1506,7 @@ Now a dropdown at the top switches the entire dashboard between targets.
 
 ---
 
-## 8. The Capstone Project: Tying It All Together
+## 8. The Project: Tying It All Together
 
 **Project: "Pulse", a monitored URL-shortener platform.**
 
